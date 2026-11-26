@@ -1,17 +1,34 @@
-# React + Vite
+# Personal Metrics Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive daily activity and productivity tracker built with **React**, **Tailwind CSS**, and **Recharts**, packaged for both web (**Vercel**) and native Android (**Capacitor**). Track time spent across core categories, monitor daily goal progress, visualize trends, and export backups in CSV or JSON format.
 
-Currently, two official plugins are available:
+**Live Web App:** [personal-metrics-frontend.vercel.app](https://personal-metrics-frontend.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- **Activity Logging:** Log daily sessions across categories (`Fitness`, `Study`, `Coding`, `Gaming`, `Reading`) with duration tracking.
+- **Today's Goals Progress:** Visual progress bars comparing logged minutes against daily targets.
+- **Real-Time Analytics Dashboard:** Interactive **Recharts** visualizations showing category distribution and activity trends.
+- **Data Backup & Export:** One-click **CSV** and **JSON** export for local backups and external analysis.
+- **Dark / Light Theme Toggle:** Clean, distraction-free UI adapted for both desktop browsers and mobile screens.
+- **Cross-Platform Android Build:** Wrapped with **Capacitor** (`android/`) to run smoothly as an Android APK alongside the web deployment.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- **Frontend:** React, Vite, Tailwind CSS
+- **Charts & Icons:** Recharts, Lucide React
+- **Mobile Packaging:** Capacitor (Android)
+- **Backend API:** FastAPI REST service hosted on Render (`personal-metrics-api`)
+- **Deployment:** Vercel
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-"// badge test" 
+## Project Structure
+
+```text
+personal-metrics-frontend/
+├── android/               # Capacitor native Android project
+├── public/                # Static assets
+├── src/                   # React components, dashboard charts & API integration
+├── capacitor.config.json  # Capacitor app & webDir configuration
+├── tailwind.config.js     # Tailwind CSS theme configuration
+├── vite.config.js         # Vite bundler configuration
+└── package.json           # Project scripts and dependencies
