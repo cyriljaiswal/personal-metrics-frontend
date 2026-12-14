@@ -12,14 +12,14 @@ A modern, cross-platform **personal activity and productivity tracking dashboard
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
-- **⚡ Quick Activity Logging:** Record daily sessions across core categories (`Fitness`, `Study`, `Coding`, `Gaming`, `Reading`) with duration in minutes.
-- **🎯 Today's Goals Tracker:** Visual progress bars comparing daily logged time against category targets so you can see remaining goals at a glance.
-- **📈 Real-Time Recharts Dashboard:** Interactive charts breaking down category distribution and daily activity trends.
-- **💾 One-Click CSV & JSON Export:** Download complete activity history as `.csv` (for Excel/Google Sheets/pandas analysis) or `.json` backups.
-- **🌓 Dark & Light Mode:** Adaptive, clean UI designed for comfortable viewing across desktop browsers and mobile screens.
-- **📱 Web + Native Android Support:** Runs both as a hosted web app on Vercel and as a native Android APK built via Capacitor & Android Studio.
+- ** Quick Activity Logging:** Record daily sessions across core categories (`Fitness`, `Study`, `Coding`, `Gaming`, `Reading`) with duration in minutes.
+- ** Today's Goals Tracker:** Visual progress bars comparing daily logged time against category targets so you can see remaining goals at a glance.
+- ** Real-Time Recharts Dashboard:** Interactive charts breaking down category distribution and daily activity trends.
+- ** One-Click CSV & JSON Export:** Download complete activity history as `.csv` (for Excel/Google Sheets/pandas analysis) or `.json` backups.
+- ** Dark & Light Mode:** Adaptive, clean UI designed for comfortable viewing across desktop browsers and mobile screens.
+- ** Web + Native Android Support:** Runs both as a hosted web app on Vercel and as a native Android APK built via Capacitor & Android Studio.
 
 ---
 
